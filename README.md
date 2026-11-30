@@ -11,9 +11,9 @@ Proyek akhir mata kuliah Embedded System, Kelas Teknik Komputer (B), Fakultas Il
 | Profil | Nama | NIM |
 | :---: | :---: | :---: |
 | <a href="https://github.com/FechL"><img src="https://github.com/FechL.png" width="60" style="border-radius: 50%;" alt="FechL" /></a> | Fawwas Aliy | 235150300111009 |
-| <a href="https://github.com/rafli5131"><img src="https://github.com/rafli5131.png" width="60" style="border-radius: 50%;" alt="FechL" /></a> | Rafliansyah Rizqi Pratama Bukhori | 235150300111024 |
+| <a href="https://github.com/rafli5131"><img src="https://github.com/rafli5131.png" width="60" style="border-radius: 50%;" alt="rafli5131" /></a> | Rafliansyah Rizqi Pratama Bukhori | 235150300111024 |
 |  | Evika Fatika Sari | 235150307111018 |
-| <a href="https://github.com/TheLittleNEET"><img src="https://github.com/TheLittleNEET.png" width="60" style="border-radius: 50%;" alt="FechL" /></a> | Irham Dzaki Alfaruq | 235150307111025 |
+| <a href="https://github.com/TheLittleNEET"><img src="https://github.com/TheLittleNEET.png" width="60" style="border-radius: 50%;" alt="TheLittleNEET" /></a> | Irham Dzaki Alfaruq | 235150307111025 |
 
 ## Latar Belakang
 
