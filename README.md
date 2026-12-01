@@ -10,8 +10,8 @@ Proyek akhir mata kuliah Embedded System (CCE62307), Kelas Teknik Komputer (B), 
 
 ## Authors
 
-| Profil | Nama | NIM | Kontribusi |
-| :---: | :---: | :---: | :--- |
+| Profil | Nama | NIM |
+| :---: | :---: | :---: |
 | <a href="https://github.com/FechL"><img src="https://github.com/FechL.png" width="60" style="border-radius: 50%;" alt="FechL" /></a> | Fawwas Aliy | 235150300111009 |
 | <a href="https://github.com/rafli5131"><img src="https://github.com/rafli5131.png" width="60" style="border-radius: 50%;" alt="rafli5131" /></a> | Rafliansyah Rizqi Pratama Bukhori | 235150300111024 |
 |  | Evika Fatika Sari | 235150307111018 |
